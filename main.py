@@ -59,7 +59,7 @@ def sensory_words_present(line: str) -> list:  # silky, savoury, glossy — in t
 
 def main() -> None:
     assert one_sentence_rule_holds(ENTRY), "one sentence, both upgrades named"
-    assert sensory_words_present(ENTRY) == ["silky", "savoury", "glossy"]
+    assert sensory_words_present(ENTRY) == ["silky", "savoury", "glossy"]  # all three, in order
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(ENTRY + "\n", encoding="utf-8")
